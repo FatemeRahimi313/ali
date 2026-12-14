@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>تا ۶ دی | همراه یاسین</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="loginView" class="login-wrap">
+    <section class="login-card">
+      <div class="moon">☾</div>
+      <p class="eyebrow">با توکل و امید</p>
+      <h1>تا ۶ دی</h1>
+      <p class="muted">دفترچه دعا و پیگیری روزانه برای یاسین</p>
+      <form id="loginForm">
+        <label for="passwordInput">رمز ورود</label>
+        <input id="passwordInput" type="password" autocomplete="current-password" placeholder="رمز را وارد کن" required>
+        <button class="primary" type="submit">ورود به دفترچه</button>
+        <p id="loginError" class="error" aria-live="polite"></p>
+      </form>
+      <p class="hint">ورود اول: یک رمز دلخواه بساز و ثبت کن.</p>
+    </section>
+  </main>
+
+  <main id="appView" class="app hidden">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">دفترچه نیت و استمرار</p>
+        <h1>تا ۶ دی <span>✦</span></h1>
+        <p class="muted">برای قبولی یاسین در هوافضا</p>
+      </div>
+      <button id="logoutBtn" class="ghost" type="button">خروج</button>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="pill">۲۳ آذر تا ۶ دی ۱۴۰۵</span>
+        <h2>قدم‌به‌قدم، با امید و توکل</h2>
+        <p>هر روز انجام اعمال را تیک بزن؛ پیشرفتت در همین دستگاه ذخیره می‌شود.</p>
+      </div>
+      <div class="progress-ring" aria-label="درصد انجام اعمال">
+        <strong id="progressPercent">۰٪</strong><small>پیشرفت کل</small>
+      </div>
+    </section>
+
+    <section class="summary">
+      <div><strong id="doneCount">۰</strong><span>انجام‌شده</span></div>
+      <div><strong id="totalCount">۰</strong><span>مجموع موارد</span></div>
+      <div><strong>۱۴</strong><span>روز برنامه</span></div>
+    </section>
+
+    <section class="toolbar">
+      <label for="daySelect">رفتن به روز</label>
+      <select id="daySelect"></select>
+      <button id="expandAllBtn" class="ghost" type="button">نمایش همه روزها</button>
+    </section>
+
+    <section id="daysContainer" class="days"></section>
+
+    <section class="goal-card">
+      <div>
+        <p class="eyebrow">هدف روز پایانی</p>
+        <h2>۶ دی؛ اعلام نتیجه هوافضای یاسین</h2>
+        <p>این بخش فقط پس از اعلام نتیجه واقعی تیک زده شود. ان‌شاءالله خبرهای خوب.</p>
+      </div>
+      <label class="goal-check"><input id="acceptanceCheck" type="checkbox"><span class="checkmark"></span><b>قبولی اعلام شد</b></label>
+    </section>
+
+    <section class="notes-card">
+      <label for="notes">یادداشت و نیت روزانه</label>
+      <textarea id="notes" rows="3" placeholder="اینجا یادداشتت را بنویس..."></textarea>
+      <div class="actions">
+        <button id="saveNoteBtn" class="primary small" type="button">ذخیره یادداشت</button>
+        <button id="changePasswordBtn" class="ghost small" type="button">تغییر رمز</button>
+        <button id="exportBtn" class="ghost small" type="button">پشتیبان‌گیری</button>
+        <label class="ghost small file-label">بازیابی پشتیبان<input id="importInput" type="file" accept="application/json"></label>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+
+    <footer>با آرزوی آرامش، امید و بهترین نتیجه برای یاسین 🤍</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
